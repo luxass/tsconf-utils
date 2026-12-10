@@ -206,8 +206,8 @@ catalogs:
       specifier: 7.1.0-beta.tsrs4
       version: 7.1.0-beta.tsrs4
     typescript-5:
-      specifier: npm:typescript@5.9.3
-      version: 5.9.3
+      specifier: npm:typescript@7.0.2
+      version: 7.0.2
     typescript-6:
       specifier: npm:typescript@6.0.3
       version: 6.0.3
@@ -262,7 +262,7 @@ importers:
         version: 7.0.2
       typescript-5:
         specifier: catalog:test
-        version: typescript@5.9.3
+        version: typescript@7.0.2
       typescript-6:
         specifier: catalog:test
         version: typescript@6.0.3
@@ -1221,6 +1221,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1534,11 +1535,6 @@ packages:
   tsrs@7.1.0-beta.tsrs4:
     resolution: {integrity: sha512-tPeUolNTUDJFk1Fc660PyFGUK/epGbuQVoo+2GnCIWkNDWp8i1DMI5n2X8pxxevi/3zbO8UvIKjWgE4T7OOCeA==}
     engines: {node: '>=16.20.0'}
-    hasBin: true
-
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
-    engines: {node: '>=14.17'}
     hasBin: true
 
   typescript@6.0.3:
@@ -2474,8 +2470,6 @@ snapshots:
       '@tsrs/linux-x64-musl': 7.1.0-beta.tsrs4
       '@tsrs/win32-arm64': 7.1.0-beta.tsrs4
       '@tsrs/win32-x64': 7.1.0-beta.tsrs4
-
-  typescript@5.9.3: {}
 
   typescript@6.0.3: {}
 
